@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>من نحن</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      min-height: 100vh;
+      color: #fff;
+      direction: rtl;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #00d4ff;
+      text-shadow: 0 0 10px rgba(0,212,255,0.4);
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      color: #ccc;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #00d4ff;
+      text-shadow: 0 0 6px #00d4ff;
+    }
+
+    .page-header {
+      text-align: center;
+      padding: 60px 20px 10px;
+    }
+
+    .page-header h1 {
+      font-size: 2.8rem;
+      color: #00d4ff;
+      margin-bottom: 5px;
+    }
+
+    .page-header p {
+      color: #aaa;
+      font-size: 1.1rem;
+    }
+
+    .team-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      padding: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .member-card {
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 35px 25px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.12);
+      transition: 0.3s;
+    }
+
+    .member-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(0,212,255,0.2);
+      border-color: #00d4ff;
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00d4ff, #0066ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      margin: 0 auto 20px;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .member-card h2 {
+      font-size: 1.7rem;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .role {
+      color: #00d4ff;
+      font-weight: 600;
+      margin-bottom: 18px;
+      font-size: 1rem;
+    }
+
+    .contact-info p {
+      color: #ccc;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      word-break: break-all;
+    }
+
+    .contact-info span {
+      color: #00d4ff;
+      font-weight: 600;
+      margin-left: 5px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 25px;
+      color: #888;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 20px;
+    }
+
+    @media (max-width: 500px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🤖 روبوتيكا</div>
+    <ul class="nav-links">
+      <li><a href="login.html">تسجيل الدخول</a></li>
+      <li><a href="index.html">المحتوى</a></li>
+      <li><a href="about.html" class="active">من نحن</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <h1>فريق العمل</h1>
+    <p>تعرف على المطورين والمبدعين خلف هذا المشروع</p>
+  </div>
+
+  <div class="team-container">
+    <div class="member-card">
+      <div class="avatar">أح</div>
+      <h2>مهند محمد</h2>
+      <p class="role">مطور ويب أول</p>
+      <div class="contact-info">
+        <p><span>📧</span> mohaned@example.com</p>
+        <p><span>📞</span> +20 101 234 5678</p>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="avatar">فط</div>
+      <h2>مهند مرسي</h2>
+      <p class="role">مصممة جرافيك</p>
+      <div class="contact-info">
+        <p><span>📧</span> mohaned@example.com</p>
+        <p><span>📞</span> +20 102 345 6789</p>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="avatar">يوس</div>
+      <h2> مهاب سلامة</h2>
+      <p class="role">مهندس روبوتات</p>
+      <div class="contact-info">
+        <p><span>📧</span> mohab@example.com</p>
+        <p><span>📞</span> +20 103 456 7890</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    جميع الحقوق محفوظة &copy; 2026 – روبوتيكا
+  </footer>
+</body>
+</html>

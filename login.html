@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      color: #fff;
+      direction: rtl;
+    }
+
+    /* شريط التنقل */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #00d4ff;
+      text-shadow: 0 0 10px rgba(0,212,255,0.4);
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      color: #ccc;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s, text-shadow 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #00d4ff;
+      text-shadow: 0 0 6px #00d4ff;
+    }
+
+    .nav-links a.active {
+      color: #00d4ff;
+      border-bottom: 2px solid #00d4ff;
+      padding-bottom: 5px;
+    }
+
+    /* حاوية تسجيل الدخول */
+    .login-container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .login-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(16px);
+      border-radius: 20px;
+      padding: 50px 40px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 25px 45px rgba(0,0,0,0.4);
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .login-card h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 2.2rem;
+      color: #00d4ff;
+      font-weight: 700;
+    }
+
+    .login-card .subtitle {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 35px;
+      font-size: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 25px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #ddd;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 14px 18px;
+      border: none;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      font-family: 'Cairo', sans-serif;
+      font-size: 1rem;
+      outline: none;
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    .form-group input:focus {
+      border-color: #00d4ff;
+      box-shadow: 0 0 12px rgba(0,212,255,0.3);
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #00d4ff, #0099cc);
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      font-family: 'Cairo', sans-serif;
+      margin-top: 10px;
+    }
+
+    .btn-login:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(0,212,255,0.4);
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 25px;
+      color: #888;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 500px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+      }
+      .login-card {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🤖 روبوتيكا</div>
+    <ul class="nav-links">
+      <li><a href="login.html" class="active">تسجيل الدخول</a></li>
+      <li><a href="index.html">المحتوى</a></li>
+      <li><a href="about.html">من نحن</a></li>
+    </ul>
+  </nav>
+
+  <div class="login-container">
+    <div class="login-card">
+      <h2>تسجيل الدخول</h2>
+      <p class="subtitle">مرحباً بعودتك، أدخل بياناتك</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="username">اسم المستخدم</label>
+          <input type="text" id="username" placeholder="أدخل اسم المستخدم" required>
+        </div>
+        <div class="form-group">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" placeholder="أدخل كلمة المرور" required>
+        </div>
+        <button type="submit" class="btn-login">دخول</button>
+      </form>
+      <p class="footer-text">ليس لديك حساب؟ <a href="#" style="color:#00d4ff;">إنشاء حساب</a></p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const user = document.getElementById('username').value.trim();
+      const pass = document.getElementById('password').value.trim();
+      if (user === '' || pass === '') {
+        alert('يرجى ملء جميع الحقول');
+      } else {
+        window.location.href = 'content.html'; // توجيه بعد تسجيل دخول ناجح
+      }
+    });
+  </script>
+</body>
+</html>
